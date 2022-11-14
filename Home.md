@@ -1,3 +1,10 @@
-This is vijay Pradeep 
-![image](https://user-images.githubusercontent.com/31894240/200166605-e18a6008-81c6-44c3-a786-2a2633ac3e59.png)
+**Why GCP ? **
+- Cost Effective
+- Highly Scalable
+- Custom Machine Types
+- Serverless
+- Cloud Ai 
+- Big Data Analytics
+- API Platform and Ecosystem
+- Internet Of Things
 
